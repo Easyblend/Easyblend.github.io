@@ -40,9 +40,9 @@ export default function Hero() {
         >
           <span className="flex items-center gap-2 text-fg">
             <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-            Available 2026
+            Available 2027
           </span>
-          <span>Full-stack engineer · Paris</span>
+          <span>Software Engineer · Paris</span>
           <span className="hidden md:inline">Currently @ Shift Technology</span>
         </motion.div>
 
@@ -66,9 +66,10 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="max-w-xl text-lg sm:text-xl text-fg-mute leading-snug"
           >
-            I design and ship full-stack products end&#8209;to&#8209;end —
-            <span className="serif-it text-fg"> calm interfaces</span>,
-            resilient backends, software that holds up under load.
+            I engineer reliable software — from{" "}
+            <span className="serif-it text-fg">distributed services</span> and
+            event-driven workflows to the performance and tooling that keep
+            production systems dependable.
           </motion.p>
 
           <motion.div

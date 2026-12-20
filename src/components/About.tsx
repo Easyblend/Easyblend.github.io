@@ -31,22 +31,20 @@ export default function About() {
 
           <div className="space-y-6 text-fg-mute text-base sm:text-lg leading-relaxed lg:pt-6">
             <p className="text-fg">
-              I'm a full-stack engineer in Paris. Most days I'm in{" "}
-              <em className="serif-it text-fg">React + TypeScript</em>{" "}
-              on the front and{" "}
-              <em className="serif-it text-fg">Java/Spring</em> or{" "}
-              <em className="serif-it text-fg">Python/FastAPI</em> on the back,
-              with <em className="serif-it text-fg">Postgres</em> close to hand.
+              I'm a software engineer in Paris focused on{" "}
+              <em className="serif-it text-fg">distributed systems</em>,
+              backend services, and platform reliability. I work across the
+              stack, but I'm most interested in how systems communicate, scale,
+              and stay dependable.
             </p>
             <p>
-              I care about latency, test coverage, and what happens at 40
-              concurrent users. I've shipped a realtime multiplayer game backend,
-              a Web3 wallet, an ML pipeline for housing prices, a self-piloted
-              drone control surface, and a SaaS of my own that's in production
-              today.
+              I care about latency, failure modes, and observability. I've
+              load-tested services at up to 1,000 concurrent users, improved
+              P99 response latency by 45%, and built event-driven processing
+              with RabbitMQ and Spring Boot.
             </p>
             <p>
-              Currently doing platform reliability at{" "}
+              I currently work on quality and platform reliability at{" "}
               <a
                 href="https://www.shift-technology.com"
                 target="_blank"
@@ -55,7 +53,7 @@ export default function About() {
               >
                 Shift Technology
               </a>{" "}
-              on Force — an AI fraud-detection SaaS used by AXA, Allstate and
+              for Force, an AI fraud-detection SaaS used by AXA, Allstate, and
               other tier-1 insurers.
             </p>
           </div>
