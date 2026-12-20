@@ -25,15 +25,15 @@ const experience: Job[] = [
     blurb:
       "Engineering quality and platform reliability for an AI-powered fraud-detection SaaS used by leading global insurers.",
     bullets: [
-      "Led a multi-month proof of concept comparing K6 and OctoPerf for UI performance testing across React, Java, C#, and Python services. Selected and rolled out OctoPerf as the primary performance testing tool, aligning 20+ engineers across five countries.",
-      "Designed and executed performance test plans for a major European insurer — tracked P95/P99 iteration time, error rate, RPS and server CPU/RAM via Grafana on Azure.",
-      "Identified backend scalability bottlenecks through load testing, including document-upload saturation and search endpoint timeouts, providing engineering teams with actionable optimization priorities",
-      "Authored 20+ reusable K6 and OctoPerf scripts in the qa-automation repo, wired into Jenkins, GitHub Actions and Docker pipelines — cut manual QA effort by 40% and lifted regression coverage by 30%.",
-      "Leading QA initiatives for identity management, document services, international deployments, and backend service integrations across multiple enterprise customers.",
+      "Built a PowerShell/MCP AI agent that automates QA release preparation by fetching feature sets, creating Jira filters, and generating version logs — reducing preparation time by about 2–3 days per release.",
+      "Designed and executed load tests for enterprise insurance platforms, scaling workloads from 100 to 1,000 concurrent virtual users. Analysed Datadog telemetry and Azure container metrics to identify backend bottlenecks and provide actionable recommendations for performance optimisation.",
+      "Established QA ownership of automated integration testing across 8+ C#/.NET microservices, raising coverage from 60% to 90% and freeing developer capacity for core feature delivery.",
+      "Integrated 50+ Postman API tests into CI/CD via Newman, cutting regression execution time from 4 hours to 45 minutes while reducing manual validation effort.",
+      "Provisioned virtual machines for on-premises performance testing in controlled environments, meeting strict GDPR requirements without sacrificing test fidelity.",
     ],
-    stack: ["Performance Testing: OctoPerf, k6",
+    stack: ["Performance Testing: Apache JMeter, Gatling, OctoPerf, k6",
       "Backend: .NET (C#), Java, Python",
-      "Frontend: React",
+      "Frontend: TypeScript, React, Next.js, Tailwind CSS",
       "Observability: Grafana",
       "Infrastructure: Azure, Docker",
       "CI/CD: Jenkins, GitHub Actions"],
@@ -47,12 +47,12 @@ const experience: Job[] = [
     blurb:
       "Owned end-to-end frontend delivery for Kanop's climate-tech web platform, partnering with Product, Design and a senior backend engineer.",
     bullets: [
-      "Built type-safe React + TypeScript UI, integrating new REST APIs via React Query.",
-      "Introduced Jest & React Testing Library — reached 90% coverage on critical user flows.",
-      "Shipped UI/UX improvements that landed directly on product KPIs (dashboard usability, onboarding).",
+      "Built 20+ reusable React components, reducing duplicated UI code by 40%.",
+      "Implemented RTK Query client-side caching across 10+ core dashboards, eliminating 60% of redundant REST API calls and lowering page transition times by 350 ms.",
+      "Migrated 30+ legacy npm dependencies to stable releases, resolving critical security vulnerabilities and type mismatches while streamlining CI builds.",
     ],
     stack: [
-      "Frontend: React, TypeScript",
+      "Frontend: React, TypeScript, Next.js, Tailwind CSS",
       "State/Data: React Query",
       "Testing: Jest, React Testing Library",
       "Styling: Tailwind CSS"
@@ -67,10 +67,11 @@ const experience: Job[] = [
     blurb:
       "A live SaaS that connects devs with real human testers for pre-launch bug-hunting — structured reports, triage workflow, screenshots, email digests.",
     bullets: [
-      "Designed and shipped a Next.js 16 monorepo — marketing site + authenticated product app sharing one Postgres database via Prisma 7.",
-      "Built a 3-role RBAC layer (DEV / TESTER / ADMIN) on top of Supabase Auth, enforced in edge middleware and per-route with HTTP-only JWT cookies.",
-      "Engineered the end-to-end bug pipeline: React Hook Form → Cloudinary upload → Prisma transaction → owner notification, with an OPEN → IN_PROGRESS → RESOLVED → CLOSED triage flow.",
-      "Built a secret-gated weekly Vercel Cron that groups OPEN/RESOLVED bugs per project owner and sends digest emails via Brevo SMTP.",
+      "Built and launched a crowdsourced testing SaaS serving 200+ registered users, combining automated web crawling with crowdsourced bug lifecycle management.",
+      "Engineered a Playwright crawler that scans 100+ pages per application to detect broken links, UI defects, and content issues before human review.",
+      "Architected an asynchronous RabbitMQ queue and Spring Boot microservice for background project processing, automated reminders, and transactional email notifications.",
+      "Implemented automated bug tracking, inactive-project pruning, structured audit logging, and background worker jobs.",
+      "Containerized microservices with Docker and deployed to cloud infrastructure using Vercel, with Sentry monitoring.",
     ],
     stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind 4", "Prisma", "PostgreSQL", "Supabase", "Cloudinary", "Brevo", "Vercel"],
   },
